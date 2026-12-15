@@ -6,4 +6,6 @@ Projektile on seni kulunud umbes 18 tundi kokku, mis on osa kogumahust ehk umbes
 ## Edasised plaanid
 Beetaversiooniks plaanime lisada puuduolevad funktsioonid näiteks automatiseerida loengute lisamist, parandada kasutajaliidest, testida programmi põhjalikumalt ning parandada koodi. Lõpuks valmistume viimase praktikumi esitluseks.
 ## Tehisaru
-Tehisaru kasutasime, aga minimaalselt ja kasutasime seda, et saada abi ise koodi kirjutamisel. Tehisaru poolt saime abi peamiselt salvestussüsteemi loomisel, sest ei teadnud ise kuidas sellele läheneda. Samuti tekkis meil veateade koodireal mis ei eksisteerinud ja kasutasime AI abi, et see likvideerida, sest see oli probleemne.
+Tehisaru kasutasime projekti jooksul abivahendina, mitte kogu programmi kirjutamiseks. Peamiselt kasutasime seda ideede saamiseks, vigade leidmiseks ja mõne keerulisema koha selgitamiseks. Tehisaru abiga valmis osa salvestussüsteemist ning saime abi andmete faili kirjutamise ja sealt lugemise loogika mõistmisel. Samuti kasutasime seda mõne veateate lahendamisel, kui probleem ei olnud kohe koodist arusaadav.
+
+Tehisaru pakutud lahendusi pidime ise muutma ja kohandama, sest kõik vastused ei sobinud täpselt meie programmi ülesehitusega. Parandasime muutujate nimesid, kohandasime funktsioone enda koodiga ning testisime, kas lahendus päriselt töötab. Õppisime paremini aru saama, kuidas andmete salvestamine töötab, kuidas vigu süsteemselt otsida ning miks ei tasu tehisaru vastuseid otse kopeerida ilma neid mõistmata.
